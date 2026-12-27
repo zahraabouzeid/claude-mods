@@ -1,0 +1,5 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "zahraabouzeid" },
+  "plugins": [{ "name": "github-theme", "source": "./themes/github-theme" }]
+}
