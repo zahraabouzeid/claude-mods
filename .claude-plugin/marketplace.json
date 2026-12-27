@@ -3,6 +3,7 @@
   "owner": { "name": "zahraabouzeid" },
   "plugins": [
     { "name": "github-theme", "source": "./themes/github-theme" },
-    { "name": "discord-theme", "source": "./themes/discord-theme" }
+    { "name": "discord-theme", "source": "./themes/discord-theme" },
+    { "name": "flibbertigibbet", "source": "./mods/flibbertigibbet" }
   ]
 }
