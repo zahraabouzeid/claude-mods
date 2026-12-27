@@ -1,6 +1,7 @@
 # Claude Mods
 
-Mods for Claude Code. There is one so far, a GitHub theme for the desktop app.
+Mods for Claude Code. There are two so far, a GitHub theme and a Discord
+theme for the desktop app.
 
 ## GitHub Theme
 
@@ -12,33 +13,42 @@ Tested in the Claude desktop app on Windows 11.
 
 ![GitHub theme in light mode](docs/github-theme-light.png)
 
+## Discord Theme
+
+Uses the colors of Discord's dark and light themes. Your own messages appear in
+blurple boxes.
+
 ## Install
 
 In the desktop app, click **+** next to the prompt box, then **Plugins** and
 **Add marketplace**. Enter `zahraabouzeid/claude-mods` and add
-`github-theme`.
+`github-theme` or `discord-theme`.
 
 From a shell:
 
 ```sh
 claude plugin install github-theme --marketplace zahraabouzeid/claude-mods
+claude plugin install discord-theme --marketplace zahraabouzeid/claude-mods
 ```
 
-The theme shows in sessions started after the install. To turn it off or on again:
+A theme shows in sessions started after the install. Only one theme can be active,
+so turn one off before you use the other:
 
 ```sh
 claude plugin disable github-theme
-claude plugin enable github-theme
+claude plugin enable discord-theme
 ```
 
 ## Development
 
-The colors are in `themes/github-theme/hooks/register.ts`. `make-colors.js` and
+The colors of each theme are in its `hooks/register.ts`. `make-colors.js` and
 `make-colors.d.ts` come from Claude Code and stay unchanged.
 
 ```sh
 claude plugin validate themes/github-theme
 claude plugin test themes/github-theme
+claude plugin validate themes/discord-theme
+claude plugin test themes/discord-theme
 ```
 
 ## License
