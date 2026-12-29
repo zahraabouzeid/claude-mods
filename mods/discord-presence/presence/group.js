@@ -7,7 +7,7 @@ import { createInterface } from 'node:readline'
 const isWindows = process.platform === 'win32'
 
 export function groupPath() {
-  const name = `flibbertigibbet-${userInfo().username}`
+  const name = `discord-presence-${userInfo().username}`
   return isWindows ? `\\\\?\\pipe\\${name}` : join(tmpdir(), `${name}.sock`)
 }
 

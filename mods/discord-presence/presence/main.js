@@ -7,7 +7,7 @@ import { pick } from './phrases.js'
 const MINUTE = 60_000
 
 const applicationId = process.argv[2]
-const { DISCORD_IPC_PATH, FLIBBERTIGIBBET_PATH } = process.env
+const { DISCORD_IPC_PATH, PRESENCE_GROUP_PATH } = process.env
 
 let discord
 let start
@@ -20,7 +20,7 @@ function show(status) {
 }
 
 const group = new Group({
-  path: FLIBBERTIGIBBET_PATH,
+  path: PRESENCE_GROUP_PATH,
   onLead(since) {
     start = since
     discord = new Discord({ applicationId, paths: DISCORD_IPC_PATH ? [DISCORD_IPC_PATH] : undefined })

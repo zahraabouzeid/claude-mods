@@ -70,7 +70,7 @@ async function fakeDiscord(t) {
       return args
     },
     start() {
-      const env = { ...process.env, DISCORD_IPC_PATH: path, FLIBBERTIGIBBET_PATH: group }
+      const env = { ...process.env, DISCORD_IPC_PATH: path, PRESENCE_GROUP_PATH: group }
       const child = spawn(process.execPath, [main, '123'], { env, stdio: ['pipe', 'inherit', 'inherit'] })
       t.after(() => child.kill())
       return child
