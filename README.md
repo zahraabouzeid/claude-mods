@@ -1,7 +1,7 @@
 # Claude Mods
 
 Mods for Claude Code: a GitHub theme and a Discord theme for the desktop app, and
-Flibbertigibbet, which shows on your Discord profile that you are working with
+Discord Presence, which shows on your Discord profile that you are working with
 Claude Code.
 
 ## GitHub Theme
@@ -19,7 +19,7 @@ Tested in the Claude desktop app on Windows 11.
 Uses the colors of Discord's dark and light themes. Your own messages appear in
 blurple boxes.
 
-## Flibbertigibbet
+## Discord Presence
 
 Shows an activity called Opus 5.6 on your Discord profile, with lines such as
 "Flibbertigibbeting with Claude…" while Claude works and "Touching grass…"
@@ -28,7 +28,7 @@ until the session ends. Several sessions share one activity, which shows Claude
 working as long as one of them is. Project names, chat titles and file names are
 never sent to Discord.
 
-![Discord activity that reads "Opus 5.6, Gitifying with Claude…"](docs/flibbertigibbet.png)
+![Discord activity that reads "Opus 5.6, Gitifying with Claude…"](docs/discord-presence.png)
 
 It needs [Node.js](https://nodejs.org) and the Discord desktop app on the same
 computer. In Discord, activity sharing has to be turned on. Tested on Windows 11.
@@ -37,14 +37,14 @@ computer. In Discord, activity sharing has to be turned on. Tested on Windows 11
 
 In the desktop app, click **+** next to the prompt box, then **Plugins** and
 **Add marketplace**. Enter `zahraabouzeid/claude-mods` and add
-`github-theme`, `discord-theme` or `flibbertigibbet`.
+`github-theme`, `discord-theme` or `discord-presence`.
 
 From a shell:
 
 ```sh
 claude plugin install github-theme --marketplace zahraabouzeid/claude-mods
 claude plugin install discord-theme --marketplace zahraabouzeid/claude-mods
-claude plugin install flibbertigibbet --marketplace zahraabouzeid/claude-mods
+claude plugin install discord-presence --marketplace zahraabouzeid/claude-mods
 ```
 
 A mod runs in sessions started after the install. Only one theme can be active,
@@ -65,17 +65,17 @@ claude plugin validate themes/github-theme
 claude plugin test themes/github-theme
 claude plugin validate themes/discord-theme
 claude plugin test themes/discord-theme
-claude plugin validate mods/flibbertigibbet
-claude plugin test mods/flibbertigibbet
-npm test --prefix mods/flibbertigibbet/presence
+claude plugin validate mods/discord-presence
+claude plugin test mods/discord-presence
+npm test --prefix mods/discord-presence/presence
 ```
 
-The lines Flibbertigibbet shows are in `presence/phrases.js`. The activity's name
+The lines Discord Presence shows are in `presence/phrases.js`. The activity's name
 and icon belong to the Discord application whose ID is in its `hooks/register.ts`.
 
 ## License
 
-[MIT](LICENSE), except for Flibbertigibbet's icon. It shows Clawd, the Claude Code
+[MIT](LICENSE), except for the icon of Discord Presence. It shows Clawd, the Claude Code
 mascot, which belongs to Anthropic.
 
 Not affiliated with GitHub, Discord or Anthropic.
